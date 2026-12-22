@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dr. Mariam — Dental Hospital</title><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head><body>
+<div class="loading" id="loading"><div>✦</div><h1>DR. MARIAM</h1><p>Opening the dental clinic…</p></div>
+<main id="ui">
+<header><h1>DR. <span>MARIAM</span></h1><p>DENTAL HOSPITAL · HEALTHY SMILES START HERE</p></header>
+<div class="patient"><b>☺</b><div><strong id="patientName">Today's patient</strong><small id="status">Waiting for Dr. Mariam</small></div></div>
+<div class="speech" id="message">Welcome to Dr. Mariam's dental clinic! 🦷</div>
+<section class="panel"><div class="label">CLINIC ACTIONS</div><div class="actions">
+<button data-action="welcome">👋 Welcome</button><button data-action="examine">🦷 Examine</button>
+<button data-action="clean">✨ Cleaning</button><button data-action="xray">🩻 X-ray</button>
+<button data-action="smile">😁 Show smile</button><button data-action="next">🧑 Next patient</button>
+<button data-action="reset">↩️ Reset room</button><button id="photo">📸 Screenshot</button>
+</div><div class="hint">Drag to look around · Scroll to zoom · Choose a clinic action</div></section>
+</main><script type="module" src="main.js"></script></body></html>
